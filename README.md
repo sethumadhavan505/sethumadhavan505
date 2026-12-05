@@ -98,12 +98,15 @@ YOLOv8 • ResNet50 • Mask R-CNN
 
 ## 📈 Contribution Graph
 
+
+## 📈 Contribution Graph
+
 <p align="center">
   <a href="https://github.com/sethumadhavan505">
     <img
       width="100%"
-      src="https://github-readme-activity-graph.vercel.app/graph?username=sethumadhavan505&bg_color=0d1117&color=2ea043&line=2ea043&point=ffffff&area=true&hide_border=true"
-      alt="GitHub Contribution Graph"
+      src="https://github-readme-activity-graph.vercel.app/graph?username=sethumadhavan505&bg_color=0d1117&color=A371F7&line=58A6FF&point=FFFFFF&area=true&hide_border=true&custom_title=Sethu%20Madhavan's%20Contribution%20Graph"
+      alt="Sethu Madhavan GitHub Contribution Graph"
     />
   </a>
 </p>
