@@ -94,21 +94,14 @@ YOLOv8 • ResNet50 • Mask R-CNN
   <img src="https://streak-stats.demolab.com?user=sethumadhavan505&theme=github-dark-blue" height="180" alt="GitHub Streak" />
 </div>
 
-
-
-## 📈 Contribution Graph
-
-
 ## 📈 Contribution Graph
 
 <p align="center">
-  <a href="https://github.com/sethumadhavan505">
-    <img
-      width="100%"
-      src="https://github-readme-activity-graph.vercel.app/graph?username=sethumadhavan505&bg_color=0d1117&color=A371F7&line=58A6FF&point=FFFFFF&area=true&hide_border=true&custom_title=Sethu%20Madhavan's%20Contribution%20Graph"
-      alt="Sethu Madhavan GitHub Contribution Graph"
-    />
-  </a>
+  <img
+    width="100%"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sethumadhavan505&bg_color=0d1117&color=A371F7&line=58A6FF&point=FFFFFF&area=true&hide_border=true"
+    alt="Sethu Madhavan GitHub Contribution Graph"
+  />
 </p>
 
 ## 🌐 Connect With Me
