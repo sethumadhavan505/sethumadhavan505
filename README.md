@@ -51,7 +51,7 @@ YOLOv8 • ResNet50 • Mask R-CNN
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-SETHU_MADHAVAN_P-orange?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/SETHU_MADHAVAN_P/)
 
-[![CodeChef](https://img.shields.io/badge/CodeChef-sethu_505-brown?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/sethu_505)
+[![CodeChef](https://img.shields.io/badge/CodeChef-sethu_456-brown?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/sethu_456)
 
 [![Codeforces](https://img.shields.io/badge/Codeforces-SETHU_MADHAVAN_P-blue?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/SETHU_MADHAVAN_P)
 
