@@ -63,6 +63,23 @@ YOLOv8 • ResNet50 • Mask R-CNN
 ## 🏆 Open Source Contributions
 
 <p align="center">
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Asethumadhavan505+is%3Amerged+-user%3Asethumadhavan505">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dtype%253Apr%2Bauthor%253Asethumadhavan505%2Bis%253Amerged%2B-user%253Asethumadhavan505&query=%24.total_count&label=Accepted%20Open%20Source%20PRs&style=for-the-badge&logo=github&color=2ea043"
+    alt="Accepted Open Source PRs" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/External%20Merged%20PRs-0-orange?style=for-the-badge&logo=github" />
+</p>
+
+<p align="center">
+  🌱 Learning, collaborating, and contributing to the open-source community.
+</p>
+
+
+## 🔍 My Contribution Activity
+<p align="center">
   <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Asethumadhavan505">
     <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fsearch%2Fissues%3Fq%3Dauthor%253Asethumadhavan505%2520type%253Apr%2520is%253Amerged&query=%24.total_count&label=Total%20Merged%20PRs&style=for-the-badge&color=2ea043&logo=github"
          alt="Total Merged Pull Requests" />
@@ -72,11 +89,6 @@ YOLOv8 • ResNet50 • Mask R-CNN
     <img src="https://img.shields.io/badge/View-All%20Merged%20PRs-blue?style=for-the-badge&logo=github"
          alt="View All Merged PRs" />
   </a>
-</p>
-
-<p align="center">
-  🔀 <b>Contributing to Open Source</b><br/>
-  Building projects, collaborating with developers, and contributing through pull requests.
 </p>
 
 
